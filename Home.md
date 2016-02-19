@@ -1,3 +1,5 @@
+**Sorry for the dump of information. It will be organized soon.**
+
 ###Google Geocoding API
 We are using Google's Geocoding API for reverse address lookup. This API comes with the following limits: 
 
