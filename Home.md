@@ -15,19 +15,3 @@ Of interest:
 > Your approximate location is determined using information from local Wi-Fi networks, and is collected by Location Services in a manner that doesn’t personally identify you.
 >
 > -- https://support.apple.com/en-us/HT204690
-
-
-##Database entries
-
-The following data is created by this script and can be accessed via MunkiReports API:
-
-* Address - Str, Estimated street address
-* Latitude - Str, Latitude
-* Longitude - Str, Longitude
-* LatitudeAccuracy - Int, Latitude Accuracy
-* LongitudeAccuracy - Int, Longitude Accuracy
-* Altitude - Int, Altitude
-* GoogleMap - Str, Pre-populated Google Maps URL
-* LastRun - Str, Last run time stored in UTC time
-* CurrentStatus - Str, Friendly message describing last run
-* LS_Enabled - Bool, are Location Services enabled.
