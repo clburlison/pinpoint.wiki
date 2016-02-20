@@ -1,5 +1,6 @@
 * [[ Home ]]
 * [[ Preferences ]]
 * [[ MunkiReport Setup ]]
-* [[ Errors and Troubleshooting ]]
+* [[ Errors ]]
+* [[ Troubleshooting ]]
 * [[ FAQ ]]
