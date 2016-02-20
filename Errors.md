@@ -1,4 +1,4 @@
-_Pinpoint's error messages._
+_Pinpoint error messages._
 
 ##Errors 
 
