@@ -7,7 +7,6 @@ These messages are written in the `status` key of your location.plist to which i
 | Error message  |  Meaning |
 |---|---|
 | Your OS is not supported at this time  | Your OS is either too old or possibly too new for this script. |
-| Location Services was enabled. Please wait 30 seconds before doing a lookup | This status message should only be seen on the first run of this script. We need to wait 30 seconds before doing a lookup. |
 | No wireless interface found | Without a wireless interface we cannot find geodata. |
 | Unsuccessful: Unable to locate  | CoreLocation was unable to locate your Mac. <br> _Apple Error Code: 3_ |
 | Unsuccessful: Denied  | CoreLocation was denied access to location service. <br> _Apple Error Code: 2_  |
