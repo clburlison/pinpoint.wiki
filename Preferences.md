@@ -29,7 +29,7 @@ Here's a sample /Library/Preferences/com.clburlison.pinpoint.plist:
 
 ```
 
-#### Supported com.clburlison.pinpoint Keys
+#### Supported Keys
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
