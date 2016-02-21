@@ -1,5 +1,3 @@
-_Troubleshooting pinpoint._
-
 The best way to get information about pinpoint is via the help menu:
 
 ```bash
