@@ -1,10 +1,10 @@
-### Introduction
+## Introduction
 Pinpoint stores its configuration info in the "com.clburlison.pinpoint" preferences domain. By default, this info is stored in /Library/Preferences/com.clburlison.pinpoint.plist, but you can also use MCX, or configuration profiles, or a combination of these locations with the normal defaults precedence:
 
 - MCX/Configuration profiles
 - /Library/Preferences/com.clburlison.pinpoint.plist
 
-### Details
+## Details
 
 Here's a sample of /Library/Preferences/com.clburlison.pinpoint.plist:
 
@@ -26,7 +26,7 @@ Here's a sample of /Library/Preferences/com.clburlison.pinpoint.plist:
 
 ```
 
-#### Supported Keys
+### Supported Keys
 
 | Key | Type | Default | Description |
 | --- | -------- | ------- | ----------- |
