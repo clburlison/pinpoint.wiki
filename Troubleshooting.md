@@ -1,5 +1,20 @@
 _Troubleshooting pinpoint._
 
+The best way to get information about pinpoint is via the help menu:
+
+```bash
+bash-3.2$ pinpoint -h
+usage: pinpoint [-h] [--auto] [-v] [-f] [-V]
+
+This script will attempt to locate your mac.
+
+optional arguments:
+  -h, --help     show this help message and exit
+  --auto         Used by the LaunchDaemon to find your mac in the background.
+  -v, --verbose  More verbose output. May be specified multiple times.
+  -f, --force    Force the location lookup run disregarding last check time.
+  -V, --version  Print script version
+```
 ### Verbose ouput
 In most cases the warnings produced by this script in a normal run will provide enough information to determine what the issue is. However, if you are unsure why a lookup is failing the best way to get more information is with the `verbose` output option.
 
@@ -11,4 +26,10 @@ sudo /Library/Application\ Support/pinpoint/bin/pinpoint -v
 To see a full output of warnings, information, and debug statements use:
 ```bash
 sudo /Library/Application\ Support/pinpoint/bin/pinpoint -vv
+```
+
+### Force Run
+pinpoint has a built-in safety mechanism so location checks do not run too often. However for testing you will often want to override this check. The `-f` flag will force a lookup.
+```bash
+sudo /Library/Application\ Support/pinpoint/bin/pinpoint -f
 ```
