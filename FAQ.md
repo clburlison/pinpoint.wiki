@@ -1,5 +1,6 @@
-* [[ How can I remove pinpoint? | FAQ#how-can-i-remove-pinpoint ]]
-* [[ How can I reset Location Services? | FAQ##how-can-i-reset-location-services ]]
+## Table of Contents
+1. [[ How can I remove pinpoint? | FAQ#how-can-i-remove-pinpoint ]]
+1. [[ How can I reset Location Services? | FAQ##how-can-i-reset-location-services ]]
 
 #### How can I remove pinpoint?
 ```bash
