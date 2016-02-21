@@ -1,4 +1,4 @@
-The best way to get information about pinpoint is via the help menu:
+pinpoint's help menu:
 
 ```bash
 bash-3.2$ pinpoint -h
