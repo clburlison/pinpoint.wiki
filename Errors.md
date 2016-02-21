@@ -1,6 +1,3 @@
-_Pinpoint error messages._
-
-##Errors 
 
 These messages are written in the `status` key of your location.plist to which is stored inside of your [[CacheDir|Preferences#supported-keys]].  
 
