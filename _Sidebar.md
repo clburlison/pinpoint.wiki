@@ -1,6 +1,10 @@
 * [[ Home ]]
 * [[ Preferences ]]
-* [[ MunkiReport Setup ]]
 * [[ Errors ]]
 * [[ Troubleshooting ]]
 * [[ FAQ ]]
+---
+
+External 
+* [[ AutoPkg ]]
+* [[ MunkiReport Setup ]]
