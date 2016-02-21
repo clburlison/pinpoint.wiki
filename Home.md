@@ -1,6 +1,6 @@
 
 ## Introduction 
-pinpoint is a project for enabling finding your Mac. Once a location has been found this data is written to disk in a plist format for easy parsing. Although this project is still in the infant stage of its life most features have already made their way into this project:
+pinpoint is a project for finding your Mac. Once a location has been found this data is written to disk in a plist format for easy parsing. Although this project is still in the infant stage of its life most features have already made their way into this project:
 
 * Geocoding lookup to locate your Mac
 * Reverse Geocoding (address lookup) via Google's Geocoding API 
