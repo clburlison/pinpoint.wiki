@@ -9,6 +9,6 @@ sudo rm -f /Library/LaunchDaemons/com.clburlison.pinpoint.plist
 ```
 
 #### How can I reset Location Services?
-If location services become brokens or unstable due to manually playing with `/var/db/locationd/clients.plist` you can reset the service with the following script. [reset_location_services.py](https://github.com/clburlison/scripts/blob/master/clburlison_scripts/reset_location_services/reset_location_services.py)  
+If location services becomes broken or unstable due to manually playing with `/var/db/locationd/clients.plist` you can reset the service with the following script. [reset_location_services.py](https://github.com/clburlison/scripts/blob/master/clburlison_scripts/reset_location_services/reset_location_services.py)  
 
 _Note_: this is not needed for normal pinpoint operations. However for development/testing purposes this process is useful.  
