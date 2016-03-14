@@ -1,4 +1,4 @@
-With the upcoming release of MunkiReport 2.8.0 a [location module](https://github.com/munkireport/munkireport-php/tree/wip/app/modules/location) has been added. pinpoint is the backend that provides that module with data. By default no changes are needed for pinpoint to work with MunkiReport however if you wish to make changes using the built in [[ Preferences | Preferences ]] that is supported.
+With the upcoming release of MunkiReport 2.8.2 a [location module](https://github.com/munkireport/munkireport-php/tree/wip/app/modules/location) has been added. pinpoint is the backend that provides that module with data. By default no changes are needed for pinpoint to work with MunkiReport however if you wish to make changes using the built in [[ Preferences | Preferences ]] that is supported.
 
 _Note:_ Do **not** change the `CacheDir` [[ preference key | Preferences#supported-keys ]] as that will break reporting. 
 
