@@ -15,7 +15,7 @@ This script requires a wireless adapter to obtain location data. On older Macs t
 ### CoreLocation
 > The Core Location framework lets you determine the current location or heading associated with a device. The framework uses the available hardware to determine the user’s position and heading. You use the classes and protocols in this framework to configure and schedule the delivery of location and heading events. You can also use it to define geographic regions and monitor when the user crosses the boundaries of those regions. In iOS, you can also define a region around a Bluetooth beacon.
 > 
-> -- https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CoreLocation_Framework/
+> -- [CoreLocation Dev Docs](https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CoreLocation_Framework/)
 
 
 > Your approximate location is determined using information from local Wi-Fi networks, and is collected by Location Services in a manner that doesn’t personally identify you.
