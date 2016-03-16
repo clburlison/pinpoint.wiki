@@ -6,6 +6,7 @@
 ```bash
 sudo rm -rf /Library/Application\ Support/pinpoint/
 sudo rm -f /Library/LaunchDaemons/com.clburlison.pinpoint.plist
+sudo rm -f /Library/Preferences/com.clburlison.pinpoint.plist
 ```
 
 #### How can I reset Location Services?
