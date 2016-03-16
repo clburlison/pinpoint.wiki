@@ -8,10 +8,15 @@ pinpoint is a project for finding your Mac. Once a location has been found this 
 * Random delay built into the LaunchDaemon so machines don't all checkin a specific times
 * Logging for troubleshooting purposes
 
+This script requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit without enabling Location Services or authorizing Python for lookups. Your Mac does not need to be connected to an active SSID for location data to be found just enabled.
+
 ## Technologies Used
 
 ### CoreLocation
-CoreLocation requires a wireless adapter to obtain lookup information. On older Macs that did not ship with a wireless adapter this script will exit without enabling Location Services or authorizing Python for lookups. Your Mac does not need to be connected to an active SSID for location data to be found just enabled.
+> The Core Location framework lets you determine the current location or heading associated with a device. The framework uses the available hardware to determine the user’s position and heading. You use the classes and protocols in this framework to configure and schedule the delivery of location and heading events. You can also use it to define geographic regions and monitor when the user crosses the boundaries of those regions. In iOS, you can also define a region around a Bluetooth beacon.
+> 
+> -- https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CoreLocation_Framework/
+
 
 > Your approximate location is determined using information from local Wi-Fi networks, and is collected by Location Services in a manner that doesn’t personally identify you.
 >
