@@ -1,12 +1,14 @@
+pinpoint
 * [[ Home ]]
 * [[ Preferences ]]
 * [[ Errors ]]
+* [[ Preflight And Postflight Scripts ]]
 * [[ Troubleshooting ]]
 * [[ FAQ ]]
 * [[ Development setup ]]
 
 ---
 
-External 
+External projects 
 * [[ AutoPkg ]]
 * [[ MunkiReport Setup ]]
