@@ -72,20 +72,20 @@ Packaging the `preflight` or `postflight` script can be done with the Makefile l
 
 1. Clone this project:
 
-	```
-	$ git clone https://github.com/clburlison/pinpoint.git pinpoint && cd $_/examples/pinpoint-script
-	```
+    ```bash
+    git clone https://github.com/clburlison/pinpoint.git pinpoint && cd $_/examples/pinpoint-script
+    ```
 
 1. Create a working directory file structure:
 
-	```
-	$ make setup
-	```
+    ```bash
+    make setup
+    ```
 
 1. Modify the `preflight` and/or `postflight` script(s) inside of the pkgroot folder. If you don't plan on using one of the scripts delete it.
 1. After all changes are made test your script locally.
 1. Create the package. 
 
-	```
-	$ make pkg
-	```
+    ```bash
+    make pkg
+    ```
