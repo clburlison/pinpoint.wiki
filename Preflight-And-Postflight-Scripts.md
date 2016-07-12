@@ -35,6 +35,7 @@ NOTE: the below script uses external python modules, these modules must be insta
 
 
     import tinys3
+    import subprocess
 
     S3_ACCESS_KEY = ''
     S3_SECRET_KEY = ''
