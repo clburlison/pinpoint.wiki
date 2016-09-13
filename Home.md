@@ -17,16 +17,16 @@ CoreLocation is used by default for both Geocoding lookup requests and reverse l
 
 > The Core Location framework lets you determine the current location or heading associated with a device. The framework uses the available hardware to determine the user’s position and heading. You use the classes and protocols in this framework to configure and schedule the delivery of location and heading events. You can also use it to define geographic regions and monitor when the user crosses the boundaries of those regions. In iOS, you can also define a region around a Bluetooth beacon.
 > 
-> - [CoreLocation Dev Docs](https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CoreLocation_Framework/)
+> -- [CoreLocation Dev Docs](https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CoreLocation_Framework/)
 
 > The CLGeocoder class provides services for converting between a coordinate (specified as a latitude and longitude) and the user-friendly representation of that coordinate. A user-friendly representation of the coordinate typically consists of the street, city, state, and country information corresponding to the given location, but it may also contain a relevant point of interest, landmarks, or other identifying information. A geocoder object is a single-shot object that works with a network-based service to look up placemark information for its specified coordinate value.
 > 
-> - [CLGeocoder Dev Docs](https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CLGeocoder_class/index.html)
+> -- [CLGeocoder Dev Docs](https://developer.apple.com/library/mac/documentation/CoreLocation/Reference/CLGeocoder_class/index.html)
 
 
 > Your approximate location is determined using information from local Wi-Fi networks, and is collected by Location Services in a manner that doesn’t personally identify you.
 >
-> - https://support.apple.com/en-us/HT204690
+> -- https://support.apple.com/en-us/HT204690
 
 
 ### Google's Geocoding API
