@@ -5,7 +5,6 @@ pinpoint
 * [[ Preflight And Postflight Scripts ]]
 * [[ Troubleshooting ]]
 * [[ FAQ ]]
-* [[ Development setup ]]
 
 ---
 
