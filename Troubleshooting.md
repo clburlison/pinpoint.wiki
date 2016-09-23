@@ -34,8 +34,10 @@ sudo /Library/Application\ Support/pinpoint/bin/pinpoint -f
 ```
 
 ### Logging
-pinpoint, as of v1.0.0, writes a verbose log to your `CacheDir/Logs/pinpoint.log`. The default location for this is: 
+pinpoint, as of [v1.0.0]() (**Unreleased**), writes a high verbose log to a 'Logs' subdirectory inside of your `CacheDir` directory. The default file location is: 
 
 ```bash
 /Library/Application Support/pinpoint/Logs/pinpoint.log
 ```
+
+This file will be automatically rotated so it does not grow larger than 5 MB in size.
