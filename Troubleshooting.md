@@ -9,10 +9,11 @@ This script will attempt to locate your mac.
 optional arguments:
   -h, --help     show this help message and exit
   --auto         Used by the LaunchDaemon to find your mac in the background.
-  -v, --verbose  More verbose output. May be specified multiple times.
+  -v, --verbose  Increase verbosity level. Repeatable up to two times.
   -f, --force    Force the location lookup run disregarding last check time.
   -V, --version  Print script version
 ```
+
 ### Verbose ouput
 In most cases the warnings produced by this script in a normal run will provide enough information to determine what the issue is. However, if you are unsure why a lookup is failing the best way to get more information is with the `verbose` output option.
 
@@ -30,4 +31,11 @@ sudo /Library/Application\ Support/pinpoint/bin/pinpoint -vv
 pinpoint has a built-in safety mechanism so location checks do not run too often. However for testing you will often want to override this check. The `-f` flag will force a lookup.
 ```bash
 sudo /Library/Application\ Support/pinpoint/bin/pinpoint -f
+```
+
+### Logging
+pinpoint, as of v1.0.0, writes a verbose log to your `CacheDir/Logs/pinpoint.log`. The default location for this is: 
+
+```bash
+/Library/Application Support/pinpoint/Logs/pinpoint.log
 ```
