@@ -25,6 +25,8 @@ Here's a sample of /Library/Preferences/com.clburlison.pinpoint.plist:
 	<false>
 	<key>EnableWireless</key>
 	<false/>
+	<key>LookupService</key>
+	<string>apple</string>
 </dict>
 </plist>
 
