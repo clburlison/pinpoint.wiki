@@ -2,19 +2,25 @@ pinpoint's help menu:
 
 ```bash
 bash-3.2$ pinpoint -h
-usage: pinpoint [-h] [--auto] [-v] [-f] [-V]
+usage: pinpoint [-h] [--auto] [-v] [-f] [-l LOOKUP] [-a ADDRESS] [-V]
 
 This script will attempt to locate your mac.
 
 optional arguments:
-  -h, --help     show this help message and exit
-  --auto         Used by the LaunchDaemon to find your mac in the background.
-  -v, --verbose  Increase verbosity level. Repeatable up to two times.
-  -f, --force    Force the location lookup run disregarding last check time.
-  -V, --version  Print script version
+  -h, --help            show this help message and exit
+  --auto                Used by the LaunchDaemon to find your mac in the
+                        background.
+  -v, --verbose         Increase verbosity level. Repeatable up to two times.
+  -f, --force           Force the location lookup run disregarding last check
+                        time.
+  -l LOOKUP, --lookup LOOKUP
+                        Override the configured lookup service.
+  -a ADDRESS, --address ADDRESS
+                        Override the configured address lookup service.
+  -V, --version         Print script version
 ```
 
-### Verbose ouput
+### Verbose output
 In most cases the warnings produced by this script in a normal run will provide enough information to determine what the issue is. However, if you are unsure why a lookup is failing the best way to get more information is with the `verbose` output option.
 
 To see warnings and information statements use:
