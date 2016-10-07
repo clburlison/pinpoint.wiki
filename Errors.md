@@ -10,5 +10,6 @@ These messages are written in the `status` key of your location.plist to which i
 | Unsuccessful: Restricted  | CoreLocation obtained restricted access to location services. <br> _Apple Error Code: 1_  |
 | Unsuccessful: Not Determined | CoreLocation could not determine a geolocation. <br> _Apple Error Code: 0_ |
 | Unsuccessful: Location Services Disabled | Location Services is disabled. This is often due to your AirPort card being turned off. However, other circumstances can provide this error. | 
+| Unsuccessful: Google lookup request failed | A download error occurred while doing the Google API lookup.  |
 | Wireless interface is turned off | The AirPort card was disabled so we stopped the run as the lookup would have failed. |
 | Error obtaining a location. LS was unresponsive or a lookup timeout occurred. | General Error. Location services failed to find a location for one or more reasons. |
