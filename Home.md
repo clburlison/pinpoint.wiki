@@ -10,6 +10,8 @@ pinpoint is a project for finding your Mac. Once a location has been found this 
 
 pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit without enabling Location Services or authorizing Python for lookups. Your Mac does not need to be connected to an active SSID for location data to be found just enabled.
 
+On each run Location Services will be enabled, and the system Python binary will be given access to Location Services (LS). Due to how LS and the CoreLocation framework interact the first run to enable all the services will take ~45 seconds. Sequential runs take about 8-12 seconds and have a pretty high accuracy.
+
 ## Technologies Used
 
 ### Apple's CoreLocation
