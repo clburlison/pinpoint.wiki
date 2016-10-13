@@ -40,7 +40,7 @@ sudo /Library/Application\ Support/pinpoint/bin/pinpoint -f
 ```
 
 ### Logging
-pinpoint, as of [v1.0.0]() (**Unreleased**), writes a high verbose log to a 'Logs' subdirectory inside of your `CacheDir` directory. The default file location is: 
+pinpoint, as of v1.0.0, writes a high verbose log to a 'Logs' subdirectory inside of your `CacheDir` directory. The default file location is: 
 
 ```bash
 /Library/Application Support/pinpoint/Logs/pinpoint.log
