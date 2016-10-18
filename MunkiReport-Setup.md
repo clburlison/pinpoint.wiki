@@ -3,7 +3,7 @@ With the release of MunkiReport 2.8.2 a [location module](https://github.com/mun
 _Note:_ Do **not** change the `CacheDir` [[ preference key | Preferences#supported-keys ]] as that will break reporting. 
 
 ### Setup (Manual)
-For MunkiReport users it is recommended that you set `pinpoint` as an 'update_for' your Munkireport package.
+For MunkiReport users it is recommended that you set `pinpoint` as an `update_for` your Munkireport package.
 
 1. Download [pinpoint](https://github.com/clburlison/pinpoint/releases).
 1. Import pinpoint with munkiimport
@@ -38,5 +38,27 @@ Rebuilding catalogs at /Users/Shared/munki_repo...
 ```
 
 ### Setup (AutoPkg)
-(wip)
-create override, add 'update_for'
+For MunkiReport users it is recommended that you set `pinpoint` as an `update_for` your Munkireport package. If you are an AutoPkg user you can use the following instructions to setup AutoPkg:
+
+1. Add the repo 
+
+    ```bash
+    autopkg repo-add https://github.com/autopkg/clburlison-recipes
+    ```
+
+1. Create an override recipe
+
+    ```bash
+    autopkg make-override pinpoint.munki
+    ```
+
+1. Modify your recipe override to include the `update_for` array inside of the `pkginfo` dictionary. 
+
+    ```xml
+    <key>update_for</key>
+    <array>
+    	<string>Munkireport</string>
+    </array>
+    ```
+
+More information regarding AutoPkg and override files can be found on the [AutoPkg Wiki](https://github.com/autopkg/autopkg/wiki/Recipe-Overrides)
