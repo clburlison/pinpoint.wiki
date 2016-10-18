@@ -1,4 +1,4 @@
-pinpoint can be downloaded and installed via [autopkg](https://github.com/autopkg/autopkg/releases).
+pinpoint can be downloaded and installed via [AutoPkg](https://github.com/autopkg/autopkg/releases).
 
 Add repo:
 ```bash
