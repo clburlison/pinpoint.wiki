@@ -1,21 +1,40 @@
 
 ## Introduction 
-pinpoint is a project for finding your Mac. Once a location has been found this data is written to disk in a plist format for easy parsing. Although this project is still in the infant stage of its life most features have already made their way into this project:
+pinpoint is a python based script that is able to find the location of your Mac using either Apple's or Google's GeoCoding APIs. It works based off of the same idea as [Prey](https://preyproject.com/), [Find My iPhone](https://support.apple.com/explore/find-my-iphone-ipad-mac-watch), or [LoJack](https://lojack.absolute.com/). However, pinpoint is different in a few ways:
 
-* Geocoding lookup to locate your Mac
-* Reverse Geocoding (address lookup)
-* The ability to enable your AirPort adapter if it is turned off
-* Random delay built into the LaunchDaemon so multiple machines don't all checkin a the same time
-* Logging for troubleshooting purposes
+* Continuously checks for location updates in the background
+* Stores location locally on disk as in a plist for easy parsing
+* Has no server backend
+* Extendable with preflight and postflight scripts
+* Completely client based
+* Free
 
-pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit without enabling Location Services or authorizing Python for lookups. Your Mac does not need to be connected to an active SSID for location data to be found just enabled.
 
-On each run Location Services will be enabled, and the system Python binary will be given access to Location Services (LS). Due to how LS and the CoreLocation framework interact the first run to enable all the services will take ~45 seconds. Sequential runs take about 8-12 seconds and have a pretty high accuracy.
+pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit. Your Mac does _not_ need to be connected to an active SSID for location data to be found just enabled. If you normally keep your wireless adapter disabled pinpoint can enable it for the run and disable it post locating.
+
+## How it works?
+
+First some terminology.
+
+* **Geocoding** - is the process of converting a postal address into geographical coordinates.
+
+* **Reverse Geocoding** - is the process of converting geographical coordinates into a human readable address (frequently a street address).
+
+For pinpoint we are sending information on wireless networks; MAC addresses, signal strength, SSID names, and other network details to APIs. When the API call returns data we get Latitude and Longitude. After we have gotten the Latitude and Longitude and make a secondary API call to Reverse Geocode the data into an address. So that the terminology doesn't overlap, pinpoint uses the word 'lookup' for geocoding and 'address' lookup for reverse geocoding. 
+
 
 ## Technologies Used
 
-### Apple's CoreLocation
-CoreLocation is used by default for both Geocoding lookup requests and reverse lookup requests.
+### Apple's Core Location
+Core Location is used by default for both geocoding lookup requests and address (reverse) lookup requests. This is often times a more accurate location since we are using Apple's Core Location framework. This is the same framework that the system uses and is also tied to the same database that iPhones use.
+
+For this lookup to work Location Services (LS) will need to be enabled, which pinpoint will do if it is currently disabled. On each run if LS will be enabled, if turned off, and the System Python binary will be given access to LS. Due to how LS and the Core Location framework interact the first run to enable all of the services will take ~45 seconds. Sequential runs take about 8-12 seconds.
+
+_Note:_ when a lookup is being processed a visual is shown in the menu bar.
+
+![Location Services lookup request menu icon](https://raw.githubusercontent.com/clburlison/pinpoint/master/support_files/LS_lookup.png)
+
+Below are some direct quotes from Apple regarding Core Location:
 
 > The Core Location framework lets you determine the current location or heading associated with a device. The framework uses the available hardware to determine the user’s position and heading. You use the classes and protocols in this framework to configure and schedule the delivery of location and heading events. You can also use it to define geographic regions and monitor when the user crosses the boundaries of those regions. In iOS, you can also define a region around a Bluetooth beacon.
 > 
@@ -32,7 +51,17 @@ CoreLocation is used by default for both Geocoding lookup requests and reverse l
 
 
 ### Google's Geocoding API
-You have the option of using Google's Google's Geocoding API for reverse address lookup and soon to locate your mac. This API comes with the following limits: 
+You have the option of using Google's Google's Geocoding API for lookup and address (reverse) lookup requests.
+
+This works by scanning for wireless networks using Apple's `airport` command located:
+
+```bash
+/System/Library/PrivateFrameworks/Apple80211.framework/Versions/A/Resources/airport
+```
+
+After a XML list of near wireless networks is returned we process that data to find the 5 wireless access point's (WAP) that are closest to your Mac. We do this by sorting based on the wireless signal strength. Then we send those networks to Google's [Geocoding API](https://developers.google.com/maps/documentation/geocoding/) in a http GET request in order to find our Latitude and Longitude. Followed by a secondary API call to do the address lookup.
+
+This API comes with the following limits: 
 
 * 2,500 free requests per day
 * 10 requests per second
