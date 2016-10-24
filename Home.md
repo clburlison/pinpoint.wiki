@@ -3,14 +3,14 @@
 pinpoint is a python based script that is able to find the location of your Mac using either Apple's or Google's GeoCoding APIs. It works based off of the same idea as [Prey](https://preyproject.com/), [Find My iPhone](https://support.apple.com/explore/find-my-iphone-ipad-mac-watch), or [LoJack](https://lojack.absolute.com/). However, pinpoint is different in a few ways:
 
 * Continuously checks for location updates in the background
-* Stores location locally on disk as in a plist for easy parsing
+* Stores location locally on disk in a plist for easy parsing
 * Has no server backend
 * Extendable with preflight and postflight scripts
 * Completely client based
 * Free
 
 
-pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit. Your Mac does _not_ need to be connected to an active SSID for location data to be found just enabled. If you normally keep your wireless adapter disabled pinpoint can enable it for the run and disable it post locating.
+pinpoint requires a wireless adapter to obtain location data. On older Macs that did not ship with a wireless adapter this script will exit. Your Mac does _not_ need to be connected to an active SSID for location data to be found, just enabled. If you normally keep your wireless adapter disabled pinpoint can enable it for the run and disable it post run.
 
 ## How it works?
 
