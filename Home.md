@@ -6,7 +6,6 @@ pinpoint is a python based script that is able to find the location of your Mac 
 * Stores location locally on disk in a plist for easy parsing
 * Has no server backend
 * Extendable with preflight and postflight scripts
-* Completely client based
 * Free
 
 
@@ -51,7 +50,7 @@ Below are some direct quotes from Apple regarding Core Location:
 
 
 ### Google's Geocoding API
-You have the option of using Google's Google's Geocoding API for lookup and address (reverse) lookup requests.
+You have the option of using Google's Geocoding API for lookup and address (reverse) lookup requests.
 
 This works by scanning for wireless networks using Apple's `airport` command located:
 
