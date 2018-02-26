@@ -67,4 +67,6 @@ This API comes with the following limits:
 
 However, it comes with the huge benefit of not needing Python to be enabled in Location Services.
 
+Additionally, to use the service you will need an API key. Please refer to the [preferences](https://github.com/clburlison/pinpoint/wiki/Preferences) for using the Google location service api. Requires v2.0.1. [Get your key here](https://developers.google.com/maps/documentation/geolocation/get-api-key).
+
 Additional information can be found: https://developers.google.com/maps/documentation/geocoding/usage-limits
