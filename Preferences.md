@@ -11,11 +11,12 @@ pinpoint stores its configuration info in the `com.clburlison.pinpoint` preferen
 | CheckWaitTime | integer | 1800 | The time in seconds, before another lookup will take place. The LaunchDaemon will run every 10 minutes, as such with the default of 1800 it will wait ~30 minutes before another lookup takes place. | 
 | DisableWireless | boolean | False | With this enabled pinpoint will disable airport adapters if they are turned turned on earlier in the run. This in conjunction with the EnableWireless will allow you to complete lookups on devices that normally have wireless disabled and return the state of the device. |
 | EnableWireless | boolean | False | With this enabled pinpoint will enable airport adapters if they are turned off prior to a lookup. pinpoint will leave the adapter turned on at the end of the run. |
+| GoogleApiKey | string | 'none' | API key for using the Google location service api. **Requires** v2.0.1.[Get your key here]. |
 | LookupService | string | apple | This allows you to choose which lookup service you wish to use. Supported values: `apple` or `google`. | 
 
 ## Sample
 
-Here's a sample of /Library/Preferences/com.clburlison.pinpoint.plist:
+Here's a sample of `/Library/Preferences/com.clburlison.pinpoint.plist`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -32,9 +33,15 @@ Here's a sample of /Library/Preferences/com.clburlison.pinpoint.plist:
 	<false>
 	<key>EnableWireless</key>
 	<false/>
+	<key>GoogleApiKey</key>
+	<string>none</string>
 	<key>LookupService</key>
 	<string>apple</string>
 </dict>
 </plist>
 
 ```
+
+
+<!-- URLs -->
+[Get your key here]: https://developers.google.com/maps/documentation/geolocation/get-api-key
