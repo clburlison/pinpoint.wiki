@@ -2,7 +2,8 @@ pinpoint's help menu:
 
 ```bash
 bash-3.2$ pinpoint -h
-usage: pinpoint [-h] [--auto] [-v] [-f] [-l LOOKUP] [-a ADDRESS] [-V]
+usage: pinpoint [-h] [--auto] [-v] [-f] [-l LOOKUP] [-k APIKEY] [-a ADDRESS]
+                [-b] [-V]
 
 This script will attempt to locate your mac.
 
@@ -15,8 +16,12 @@ optional arguments:
                         time.
   -l LOOKUP, --lookup LOOKUP
                         Override the configured lookup service.
+  -k APIKEY, --apikey APIKEY
+                        API key for the Google lookup service.
   -a ADDRESS, --address ADDRESS
                         Override the configured address lookup service.
+  -b, --fallback        Fallback on other service if specified address/lookup
+                        service fails
   -V, --version         Print script version
 ```
 
